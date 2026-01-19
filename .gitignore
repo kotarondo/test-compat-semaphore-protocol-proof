@@ -1,0 +1,10 @@
+node_modules/
+playwright-report/
+test-results/
+logs/*.log
+
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db

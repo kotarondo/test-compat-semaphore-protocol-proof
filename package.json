@@ -1,0 +1,21 @@
+{
+  "name": "test-compat-semaphore-protocol-mitonly-proof",
+  "version": "1.0.0",
+  "description": "Compatibility tests for @semaphore-protocol-mitonly/proof",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run --config=vitest.config.js",
+    "test:browser": "vitest run --config=vitest.browser.config.js"
+  },
+  "dependencies": {
+    "@semaphore-protocol/identity": "^4.0.0",
+    "@semaphore-protocol/group": "^4.0.0",
+    "@semaphore-protocol/proof": "^4.0.0",
+    "@semaphore-protocol-mitonly/proof": "^4.0.2"
+  },
+  "devDependencies": {
+    "playwright": "^1.57.0",
+    "vitest": "^4.0.17",
+    "@vitest/browser-playwright": "^4.0.1"
+  }
+}
